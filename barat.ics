@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Shanawar & Asad//Barat//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:barat-shanawar-asad-20261225@invite
+DTSTAMP:20261208T000000Z
+DTSTART:20261225T140000Z
+SUMMARY:Barat · Shanawar & Asad
+LOCATION:The Green Valley Farmhouse & Event Complex
+DESCRIPTION:Barat ceremony of Shanawar Rana with Asad Masood. 7:00 pm onwards.\nDirections: https://maps.app.goo.gl/TTMA5cxqRiHSYoZ16
+URL:https://maps.app.goo.gl/TTMA5cxqRiHSYoZ16
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Barat of Shanawar & Asad is tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
